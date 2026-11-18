@@ -1,0 +1,15 @@
+{
+    "buttonText":  "OVERVIEW",
+    "targetWindow":  10,
+    "icon":  "overview",
+    "currentPage":  -1,
+    "fontSize":  11,
+    "surfaceColour":  "#FFFFFF",
+    "textColour":  "#71808A",
+    "lineColour":  "#DCE4EA",
+    "accentColour":  "#0F9D8A",
+    "activeColour":  "#DDF4F0",
+    "pressedColour":  "#E8EEEF",
+    "navigationWrite":  "Address|AAABCQBMb2NhbCBITUkIAwAxMDAAAAAAAAIBAA==",
+    "activePageSub":  "Subscription|AAABCQBMb2NhbCBITUkIBAA5MDUwAAAAAAACAQA="
+}
