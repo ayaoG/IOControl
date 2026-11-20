@@ -1,0 +1,9 @@
+{
+    "label": "FORCE MANUAL",
+    "onText": "MANUAL",
+    "offText": "AUTO",
+    "stateEncoding": "boolean",
+    "requireManual": false,
+    "stateSub": "Subscription|AAABCQBMb2NhbCBITUkIAQAwAAAAAAACAQA=",
+    "writeAddress": "Address|AAABCQBMb2NhbCBITUkIAQAwAAAAAAACAQA="
+}

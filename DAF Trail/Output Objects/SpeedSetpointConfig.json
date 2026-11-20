@@ -1,0 +1,13 @@
+{
+    "label": "SET SPEED",
+    "minimumHz": 0,
+    "maximumHz": 50,
+    "stepHz": 0.5,
+    "rawPerHz": 1,
+    "integerRaw": false,
+    "decimalPlaces": 1,
+    "requireManual": false,
+    "nativeInputOverlay": true,
+    "speedSub": "Subscription|AAABCQBMb2NhbCBITUkIAQAwAAAAAAACAQA=",
+    "speedWrite": "Address|AAABCQBMb2NhbCBITUkIAQAwAAAAAAACAQA="
+}

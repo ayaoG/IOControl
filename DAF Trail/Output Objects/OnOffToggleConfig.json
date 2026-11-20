@@ -1,0 +1,10 @@
+{
+    "label": "RUN COMMAND",
+    "onText": "ON",
+    "offText": "OFF",
+    "stateEncoding": "uintBits",
+    "errorText": "ERROR",
+    "requireManual": false,
+    "stateSub": "Subscription|AAABCQBMb2NhbCBITUkIAQAwAAAAAAACAQA=",
+    "writeAddress": "Address|AAABCQBMb2NhbCBITUkIAQAwAAAAAAACAQA="
+}
