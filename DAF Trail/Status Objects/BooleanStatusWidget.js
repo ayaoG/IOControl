@@ -1,7 +1,7 @@
 /*
 DAF TRAIL - BOOLEAN STATUS INDICATOR
 Suggested size 200 x 30. Uses actual dimensions without stretching text.
-Config: statusName, onText, offText, onColour (green/red/orange), statusSub.
+Config: statusName, onText, offText, onColour (green/red/orange), invertSignal, statusSub.
 Read-only: bind statusSub to one BOOL/Bit, length 1. No write address needed.
 Includes startup read and automatic read recovery after communication errors.
 */
@@ -92,6 +92,7 @@ Includes startup read and automatic read recovery after communication errors.
     function receive(error, data) {
         if (!error && (!data || !data.values || !data.values.length)) { return; }
         value = error ? null : bit(data.values[0]);
+        if (value !== null && config.invertSignal === true) { value = !value; }
         if (!error) { revision++; }
         if (error) {
             console.log("Boolean status read error:", error.message || String(error));

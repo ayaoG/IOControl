@@ -3,5 +3,6 @@
     "onText": "ON",
     "offText": "OFF",
     "onColour": "green",
+    "invertSignal": false,
     "statusSub": "Subscription|AAABCQBMb2NhbCBITUkIAQAwAAAAAAACAQA="
 }
